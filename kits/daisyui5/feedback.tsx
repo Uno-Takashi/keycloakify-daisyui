@@ -1,5 +1,5 @@
 import { CircleCheck, CircleX, Info, TriangleAlert } from "lucide-react";
-import type { AlertProps, SpinnerProps } from "../ui-contract";
+import type { AlertProps, SpinnerProps } from "../../src/login/ui-contract";
 import { cx, noTexture } from "./classes";
 
 /**

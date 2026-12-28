@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import { keycloakify } from "keycloakify/vite-plugin";
 import { defineConfig, type Plugin } from "vite";
+import { kit, kitAlias } from "./kits/kit.ts";
 import { settingNames } from "./src/login/settings.ts";
 
 const licences = "third-party-licenses.md";
@@ -15,7 +16,7 @@ function stylesheetLicences(packages: string[]): Plugin {
         apply: "build",
         writeBundle({ dir = "dist" }) {
             for (const name of packages) {
-                const root = join(import.meta.dirname, "node_modules", name);
+                const root = join(import.meta.dirname, "kits", kit, "node_modules", name);
                 const { version, license } = JSON.parse(readFileSync(join(root, "package.json"), "utf8")) as {
                     version: string;
                     license: string;
@@ -36,6 +37,7 @@ function stylesheetLicences(packages: string[]): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+    resolve: { alias: kitAlias },
     // The jar contains other people's code: their licences go with it.
     build: { license: { fileName: licences } },
     plugins: [

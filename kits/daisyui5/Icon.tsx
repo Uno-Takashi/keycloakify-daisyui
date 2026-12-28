@@ -22,7 +22,7 @@ import {
     X
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import type { IconName, IconProps } from "../ui-contract";
+import type { IconName, IconProps } from "../../src/login/ui-contract";
 import { cx } from "./classes";
 
 const icons: Record<IconName, LucideIcon> = {

@@ -1,8 +1,8 @@
 /**
- * The daisyUI implementation of the UI contract (`../ui-contract.ts`).
+ * The daisyUI implementation of the UI contract (`src/login/ui-contract.ts`).
  * This folder is the only place that uses daisyUI's and Tailwind's class names.
  */
-import type { UiKit } from "../ui-contract";
+import type { UiKit } from "../../src/login/ui-contract";
 import { Button, ChoiceButton, IconButton, LinkButton } from "./buttons";
 import { Alert, Spinner } from "./feedback";
 import { Checkbox, Field, PasswordInput, Radio, Select, Textarea, TextInput } from "./fields";

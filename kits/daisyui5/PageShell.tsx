@@ -1,4 +1,4 @@
-import type { PageShellProps } from "../ui-contract";
+import type { PageShellProps } from "../../src/login/ui-contract";
 
 /** The page around the card. The colours are daisyUI's: `base-200` behind a `base-100` card. */
 export function PageShell(props: PageShellProps) {

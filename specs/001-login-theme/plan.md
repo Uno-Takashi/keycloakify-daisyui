@@ -47,4 +47,4 @@ See [docs/development.md](../../docs/development.md). Contracts: [page-porting.m
 - `@keycloakify/login-ui` may replace the page API of Keycloakify 11. The pages are then ported once more; the
   kit and the tests stay.
 - daisyUI's class names changed between its major versions (4 to 5: `form-control`, `label-text` and others
-  were removed). An upgrade to daisyUI 6 means reading its changelog against `src/login/ui/`.
+  were removed). An upgrade to daisyUI 6 means reading its changelog against `kits/`.

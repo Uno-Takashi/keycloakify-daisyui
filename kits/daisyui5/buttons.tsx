@@ -1,4 +1,9 @@
-import type { ButtonProps, ChoiceButtonProps, IconButtonProps, LinkButtonProps } from "../ui-contract";
+import type {
+    ButtonProps,
+    ChoiceButtonProps,
+    IconButtonProps,
+    LinkButtonProps
+} from "../../src/login/ui-contract";
 import { cx, noTexture } from "./classes";
 import { Icon } from "./Icon";
 

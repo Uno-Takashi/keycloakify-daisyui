@@ -1,4 +1,4 @@
-import type { CardProps, DividerProps, Gap, StackProps } from "../ui-contract";
+import type { CardProps, DividerProps, Gap, StackProps } from "../../src/login/ui-contract";
 import { cx } from "./classes";
 
 export function Card(props: CardProps) {
