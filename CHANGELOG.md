@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## Unreleased
 
+## [0.1.0] - 2026-12-29
+
+The first release.
+
 ### Added
 
 - The 38 login pages of Keycloak, drawn with daisyUI 5 on Tailwind CSS 4: no stylesheet of Keycloak's default
