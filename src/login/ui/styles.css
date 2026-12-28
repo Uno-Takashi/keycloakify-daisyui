@@ -1,0 +1,68 @@
+/*
+ * The stylesheet of the theme: Tailwind CSS with the daisyUI plugin.
+ *
+ * Tailwind only reads the files of this folder (`source(none)` and `@source`): a utility class
+ * written anywhere else produces no CSS, which keeps pages free of the library.
+ */
+
+/* Declared before Tailwind's own layers, see the rule at the end of the file. */
+@layer kc-shown;
+
+@import "tailwindcss" source(none);
+@source "./";
+
+/* daisyUI's `light` and `dark` themes; `ThemeRoot` chooses one with `data-theme` on <html>.
+   Until React has drawn the page, the system's preference decides. */
+@plugin "daisyui" {
+    themes:
+        light --default,
+        dark --prefersdark;
+    logs: false;
+}
+
+@layer components {
+    /*
+     * Text in a status colour. daisyUI's status colours are backgrounds: as text on the card they
+     * have a contrast of about 2:1 in the light theme. Mixed half and half with the text colour
+     * they keep their hue and reach 4.5:1 in both themes.
+     */
+    .kc-tone-success {
+        color: color-mix(in oklab, var(--color-success) 50%, var(--color-base-content));
+    }
+
+    .kc-tone-info {
+        color: color-mix(in oklab, var(--color-info) 50%, var(--color-base-content));
+    }
+
+    .kc-tone-warning {
+        color: color-mix(in oklab, var(--color-warning) 50%, var(--color-base-content));
+    }
+
+    .kc-tone-error {
+        color: color-mix(in oklab, var(--color-error) 50%, var(--color-base-content));
+    }
+
+    /*
+     * Links in texts that come from the server as HTML (messages, terms) carry no class.
+     * Tailwind's reset makes them look like the text around them; they get daisyUI's link back.
+     */
+    [data-kc-page] a:where(:not([class])) {
+        @apply link link-primary;
+    }
+
+    /* On the coloured background of an alert the primary colour may not be readable. */
+    [data-kc-page] .alert a:where(:not([class])) {
+        color: inherit;
+    }
+}
+
+/*
+ * Tailwind's reset hides `[hidden]` with `!important`, which an inline style cannot undo, but
+ * Keycloak's scripts show a hidden part of a page with `style.display = "block"`. An important
+ * declaration in an earlier layer wins over one in a later layer, so this layer comes first.
+ */
+@layer kc-shown {
+    [hidden][style*="display: block"] {
+        display: block !important;
+    }
+}
