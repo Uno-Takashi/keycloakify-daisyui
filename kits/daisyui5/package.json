@@ -1,0 +1,13 @@
+{
+    "name": "daisyui5",
+    "private": true,
+    "description": "daisyUI 5",
+    "license": "MIT",
+    "type": "module",
+    "dependencies": {
+        "daisyui": "^5.8.3",
+        "lucide-react": "^1.96.0",
+        "react": "catalog:",
+        "tailwindcss": "^4.3.5"
+    }
+}

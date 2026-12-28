@@ -5,6 +5,9 @@
     "description": "Keycloak login theme built with daisyUI and Keycloakify",
     "license": "MIT",
     "type": "module",
+    "imports": {
+        "#ui": "./kits/daisyui5/index.ts"
+    },
     "scripts": {
         "dev": "vite",
         "build": "tsc && vite build",
@@ -23,9 +26,8 @@
     },
     "dependencies": {
         "keycloakify": "^11.16.8",
-        "lucide-react": "^1.96.0",
-        "react": "^19.3.1",
-        "react-dom": "^19.3.1",
+        "react": "catalog:",
+        "react-dom": "catalog:",
         "simple-icons": "^16.42.0"
     },
     "devDependencies": {
@@ -41,12 +43,10 @@
         "@types/react-dom": "^19.0.0",
         "@vitejs/plugin-react": "^6.4.0",
         "axe-core": "^4.14.1",
-        "daisyui": "^5.8.3",
         "jsdom": "^31.3.0",
         "oxfmt": "^0.84.0",
         "oxlint": "^1.99.0",
         "storybook": "^11.1.0",
-        "tailwindcss": "^4.3.5",
         "typescript": "^7.1.2",
         "vite": "^8.4.6",
         "vitest": "^5.1.2"

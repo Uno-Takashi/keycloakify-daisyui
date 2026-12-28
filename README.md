@@ -34,6 +34,8 @@ default theme is loaded. Works in Chrome, Firefox and Safari.
 2. Copy it into `/opt/keycloak/providers/` and restart Keycloak.
 3. In the admin console: _Realm settings → Themes → Login theme → `daisyui`_.
 
+[docs/versioning.md](docs/versioning.md) says which major versions of daisyUI and Keycloak a release supports.
+
 See [docs/configuration.md](docs/configuration.md) for the settings and [docs/limits.md](docs/limits.md) for
 what is not covered.
 
@@ -50,8 +52,8 @@ pnpm build-keycloak-theme # the jars, in dist_keycloak/
 pnpm test:e2e             # the jar in a real Keycloak (needs Docker)
 ```
 
-Pages live in `src/login/pages/` and only use the components of `src/login/ui/`, which is the one place that
-writes daisyUI's and Tailwind's class names. To change the look, change `src/login/ui/`; to change a page,
+Pages live in `src/login/pages/` and only use the components of `kits/daisyui5/`, which is the one place that
+writes daisyUI's and Tailwind's class names. To change the look, change the kit; to change a page,
 change the page.
 [docs/development.md](docs/development.md) explains the structure and the checks.
 

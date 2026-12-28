@@ -1,5 +1,5 @@
 import { useLayoutEffect } from "react";
-import type { ThemeRootProps, ThemeSettings } from "../ui-contract";
+import type { ThemeRootProps, ThemeSettings } from "../../src/login/ui-contract";
 import "./styles.css";
 
 /** Relative luminance of a `#rgb` or `#rrggbb` colour, as WCAG defines it. */

@@ -6,7 +6,7 @@ import type {
     SelectProps,
     TextareaProps,
     TextInputProps
-} from "../ui-contract";
+} from "../../src/login/ui-contract";
 import { cx, noTexture } from "./classes";
 import { Icon } from "./Icon";
 

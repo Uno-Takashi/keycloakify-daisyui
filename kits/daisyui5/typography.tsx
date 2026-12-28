@@ -1,4 +1,4 @@
-import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../ui-contract";
+import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../../src/login/ui-contract";
 import { cx } from "./classes";
 
 /** daisyUI has no heading: Tailwind's reset leaves `h1` to `h3` unstyled, these are their sizes. */

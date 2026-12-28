@@ -1,4 +1,4 @@
-import type { DescriptionListProps, ItemListProps } from "../ui-contract";
+import type { DescriptionListProps, ItemListProps } from "../../src/login/ui-contract";
 import { cx } from "./classes";
 
 /** daisyUI's `list`, on the elements of a description list. */
