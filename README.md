@@ -24,12 +24,13 @@ default theme is loaded. Works in Chrome, Firefox and Safari.
 
 ## Use it
 
-1. Download the jar for your Keycloak from the [latest release](https://github.com/Uno-Takashi/keycloakify-daisyui/releases/latest):
+1. Download the jar for your version of Keycloak from the
+   [latest release](https://github.com/Uno-Takashi/keycloakify-daisyui/releases/latest):
 
-    | Keycloak | File                                                                                                                                                                       |
-    | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | 26       | [keycloakify-daisyui-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-daisyui/releases/latest/download/keycloakify-daisyui-for-keycloak-26.jar)             |
-    | 22 to 25 | [keycloakify-daisyui-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-daisyui/releases/latest/download/keycloakify-daisyui-for-keycloak-22-to-25.jar) |
+    | daisyUI | Keycloak | File                                                                                                                                                                         |
+    | ------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | 5       | 26       | [keycloakify-daisyui5-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-daisyui/releases/latest/download/keycloakify-daisyui5-for-keycloak-26.jar)             |
+    | 5       | 22 to 25 | [keycloakify-daisyui5-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-daisyui/releases/latest/download/keycloakify-daisyui5-for-keycloak-22-to-25.jar) |
 
 2. Copy it into `/opt/keycloak/providers/` and restart Keycloak.
 3. In the admin console: _Realm settings → Themes → Login theme → `daisyui`_.
