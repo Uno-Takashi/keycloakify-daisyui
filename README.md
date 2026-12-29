@@ -58,6 +58,16 @@ writes daisyUI's and Tailwind's class names. To change the look, change the kit;
 change the page.
 [docs/development.md](docs/development.md) explains the structure and the checks.
 
+## Other component libraries
+
+The same login theme, with the same settings, in the look of:
+
+- [Ant Design](https://github.com/Uno-Takashi/keycloakify-antd)
+- [Mantine](https://github.com/Uno-Takashi/keycloakify-mantine)
+- [Bootstrap](https://github.com/Uno-Takashi/keycloakify-bootstrap)
+- [Chakra UI](https://github.com/Uno-Takashi/keycloakify-chakra)
+- [Basecoat](https://github.com/Uno-Takashi/keycloakify-basecoat)
+
 ## Licence
 
 [MIT](LICENSE). Brand marks of identity providers come from [Simple Icons](https://simpleicons.org/) (CC0) and
