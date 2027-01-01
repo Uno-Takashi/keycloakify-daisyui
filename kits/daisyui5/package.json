@@ -6,7 +6,7 @@
     "type": "module",
     "dependencies": {
         "daisyui": "^5.8.3",
-        "lucide-react": "^1.96.0",
+        "lucide-react": "^1.98.0",
         "react": "catalog:",
         "tailwindcss": "^4.3.5"
     }
